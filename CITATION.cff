@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "BW-SOLAR-PV-PRISM: Analytical Clear-Sky Radiative Decomposition, Multi-Scale Physics-FiLM Convolutional Ensembling, and Locally-Adaptive Split-Conformal Grid-Reserve Bounds"
+message: "If you use BW-SOLAR-PV-PRISM, please cite this software and preprint."
+type: software
+authors:
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: "BespokeWorks AI Ltd, Birmingham, United Kingdom"
+date-released: "2026-12-27"
+repository-code: "https://github.com/c1theo/BW-SOLAR-PV-PRISM"
+url: "https://bespokeworks.ai"
+license: MIT
+keywords:
+  - solar-irradiance-forecasting
+  - photovoltaic-ramps
+  - conformal-prediction
+  - spinning-reserve
+  - physics-informed-ml
+  - nasa-power
